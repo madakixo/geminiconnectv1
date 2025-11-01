@@ -1,0 +1,8 @@
+{
+  "name": "Copy of ChirpStream",
+  "description": "A modern, AI-powered social media application designed to simulate a complete social experience. It features user authentication, a dynamic home feed with recommendations, user profiles, direct messaging, and a real-time conversational live streaming feature powered by the Gemini API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
